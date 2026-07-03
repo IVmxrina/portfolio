@@ -1,0 +1,11 @@
+.body-footer {
+  display: flex;
+  height: 12vh;
+  width: 100vw;
+  align-items: center;
+  justify-content: center;
+}
+
+.body-footer p {
+  text-align: center;
+}

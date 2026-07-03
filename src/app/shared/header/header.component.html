@@ -1,13 +1,12 @@
-<p>header works!</p>
 <div class="header">
     <div class="header-left">
-      <button class="button-header">Proyectos</button>
+      <button class="button-header" [routerLink]="['/proyectos']">Proyectos</button>
     </div>
     <div class="header-center">
-      <h1>MARINA CUE</h1>
+      <h1 [routerLink]="['/']">MARINA CUE</h1>
     </div>
     <div class="header-right">
-      <button class="button-header">Sobre mi</button>
-      <button class="button-header">Contacto</button>
+      <button class="button-header" [routerLink]="['/sobre-mi']">Sobre mi</button>
+      <button class="button-header" [routerLink]="['/contacto']">Contacto</button>
     </div>
   </div>

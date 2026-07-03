@@ -7,6 +7,12 @@
   justify-content: space-evenly;
   border-radius: 25px;
   margin-top: 3vh;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
 }
 
 .header-right, .header-left, .header-center {
@@ -17,12 +23,17 @@
   text-align: center;
 }
 
+h1 {
+  cursor: pointer;
+}
+
 .button-header{
   width: 33.3333%;
   height: 70%;
   border-radius: 25px;
-  border-color: rgb(44, 38, 39);
-  border-style: solid;
+  border-style: none;
+  background-color: white;
+  cursor: pointer;
 }
 
 h1{
