@@ -1,25 +1,15 @@
 
-.main-body{
-  width: 100%;
-  height: 100%;
-  display: flex;
-  justify-content: center;
-}
 
-.body-resumen{
-  background-color: white;
+.body-contenidos{
   width: 100vw;
   height: 100vh;
 
+  background-image: url('../../../app/assets/main-portada.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
 }
 
-.resumen-contenidos{
-  width: 90vw;
-  height: 100vh;
-    margin: 0 5vw;
-}
 
-.contenidos-qn-soy, .contenidos-experiencia, .contenidos-estudios, .contenidos-tecnologias {
-  width: 90vw;
-  height: 100vh;
-}
+

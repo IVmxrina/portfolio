@@ -1,12 +1,9 @@
 
 .header{
-  background-color: white;
   width: 90vw;
-  height: 8vh;
+  height: 10vh;
   display: flex;
   justify-content: space-evenly;
-  border-radius: 25px;
-  margin-top: 3vh;
 
   position: absolute;
   top: 0;
@@ -30,9 +27,8 @@ h1 {
 .button-header{
   width: 33.3333%;
   height: 70%;
-  border-radius: 25px;
+  background-color: transparent;
   border-style: none;
-  background-color: white;
   cursor: pointer;
 }
 
