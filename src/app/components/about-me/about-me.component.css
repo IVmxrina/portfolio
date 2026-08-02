@@ -47,9 +47,41 @@
 }
 
 
-.formacion-contenido{
+.formacion-contenido {
   margin-top: 30vh;
   min-height: 70vh;
+  height: auto; /* Permite flexibilidad */
+  width: 80vw;
+  background-color: rgb(117, 117, 117);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  border-radius: 30px;
+  padding: 20px; /* Evita que el texto toque los bordes de la caja gris */
+  box-sizing: border-box; /* Incluye el padding en el tamaño total */
+}
+
+.experiencia-contenido {
+  margin-top: 30vh;
+  min-height: 70vh;
+  height: auto; /* Permite flexibilidad */
+  width: 80vw;
+  background-color: rgb(117, 117, 117);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  text-align: center;
+  border-radius: 30px;
+  padding: 20px; /* Evita que el texto toque los bordes de la caja gris */
+  box-sizing: border-box; /* Incluye el padding en el tamaño total */
+}
+
+.conoce-proyectos {
+  margin-top: 30vh;
+  margin-bottom: 20vh;
+  min-height: 30vh;
   height: auto; /* Permite flexibilidad */
   width: 80vw;
   background-color: rgb(117, 117, 117);
