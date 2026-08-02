@@ -8,6 +8,11 @@
   justify-content: center; /* Centra el bloque verticalmente */
 }
 
+.portada{
+  height: 100vh;
+  width: 100vw;
+}
+
 .bloque-1 {
   /* CAMBIO CLAVE: min-height permite que si el texto es largo, la caja gris crezca */
   min-height: 70vh;
@@ -39,4 +44,20 @@
   width: 45%;
   padding: 15px; /* Margen interno para el texto */
   box-sizing: border-box;
+}
+
+
+.formacion-contenido{
+  margin-top: 30vh;
+  min-height: 70vh;
+  height: auto; /* Permite flexibilidad */
+  width: 80vw;
+  background-color: rgb(117, 117, 117);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  border-radius: 30px;
+  padding: 20px; /* Evita que el texto toque los bordes de la caja gris */
+  box-sizing: border-box; /* Incluye el padding en el tamaño total */
 }
