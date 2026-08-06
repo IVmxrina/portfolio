@@ -1,0 +1,4 @@
+- Hacer tabs de proyectos
+- Embellecer carousel proyectos
+- Hacer pagina de contacto
+- 
