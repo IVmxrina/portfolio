@@ -1,33 +1,47 @@
 <div class="body-contenido">
   <div class="cuerpo">
-    <div class="tabs">
-            <p-carousel
-                [value]="items"
-                [numVisible]="4"
-                [numScroll]="1"
-                [circular]="true"
-                class="carousel-personalizado max-w-xl mx-auto block"
-            >
-                <ng-template pTemplate="item" let-item>
-                    <div class="p-3">
-                        <!-- Contenedor interno: Centra el texto vertical y horizontalmente -->
-                        <div class="h-60 text-5xl font-semibold bg-surface-50 dark:bg-surface-950 text-surface-950 dark:text-surface-0 flex flex-col items-center justify-center rounded-xl border border-surface">
-                            <span>{{ item }}</span>
-                        </div>
-                    </div>
-                </ng-template>
-            </p-carousel>
-    </div>
+    <!-- Componente raíz de PrimeNG para controlar el estado de los tabs -->
+    <p-tabs [value]="1">
 
-    <div class="preview-proyectos">
-      <div class="portada">
-        <div class="foto"></div>
-        <div class="texto"></div>
+      <div class="tabs">
+        <p-tablist>
+          <p-carousel
+            [value]="items"
+            [numVisible]="4"
+            [numScroll]="1"
+            [circular]="true"
+            class="carousel-personalizado"
+          >
+            <ng-template pTemplate="item" let-item>
+              <div class="aaa">
+                <div class="boton-tab">
+                  <p-tab [value]="item.value">
+                    <span>{{ item.name }}</span>
+                  </p-tab>
+                </div>
+              </div>
+            </ng-template>
+          </p-carousel>
+        </p-tablist>
       </div>
 
-      <div class="demo"></div>
+      <!-- Paneles de contenido: uno para cada pestaña basado en su value -->
+      @for (item of items; track item.value) {
+        <p-tabpanel [value]="item.value">
+          <div class="preview-proyectos">
+            <div class="portada">
+              <div class="foto">
+                <!-- Aquí puedes renderizar datos específicos si lo deseas -->
+                <p>Contenido de: {{ item.name }}</p>
+              </div>
+              <div class="texto"></div>
+            </div>
+            <div class="demo"></div>
+            <div class="links-proyecto"></div>
+          </div>
+        </p-tabpanel>
+      }
 
-      <div class="links-proyecto"></div>
-    </div>
+    </p-tabs>
   </div>
 </div>

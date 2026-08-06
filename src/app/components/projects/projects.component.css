@@ -22,17 +22,29 @@
   align-items: center;
 }
 
-    .carousel-personalizado {
-      width: 90%;
-    }
+.carousel-personalizado {
+  width: 95%;
+  border: none !important;
+  border-width: 0px !important;
+  outline: none !important;
+  outline-width: 0px !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
+}
 
-.portada, .demo{
+.aaa, span, .boton-tab {
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.portada, .demo {
   margin-top: 5vh;
   width: 100%;
   height: 70vh;
   border-radius: 10px;
   background-color: gray;
-
   display: flex;
   justify-content: center;
   align-items: center;
@@ -40,12 +52,12 @@
   justify-content: space-evenly;
 }
 
-    .foto, .texto{
-      width: 48%;
-      height: 95%;
-      border-radius: 10px;
-      background-color: white;
-    }
+.foto, .texto {
+  width: 48%;
+  height: 95%;
+  border-radius: 10px;
+  background-color: white;
+}
 
 .links-proyecto {
   margin-top: 5vh;
@@ -54,4 +66,35 @@
   border-radius: 10px;
   width: 100%;
   background-color: gray;
+}
+
+/* =======================================================
+   ELIMINACIÓN RADICAL DE CONTORNOS Y MARCOS DE PRIMENG
+   ======================================================= */
+
+/* Borra bordes y sombras de todas las estructuras posibles de pestañas y carruseles */
+.p-tabs,
+.p-tablist,
+.p-tablist-content,
+.p-tablist-nav,
+.p-tab,
+.p-tab.p-tab-active,
+.p-tab:focus,
+.p-tab:focus-visible,
+.p-carousel,
+.p-carousel-content,
+.p-carousel-container,
+.p-carousel-items-content,
+.p-carousel-item,
+.p-carousel-prev,
+.p-carousel-next,
+.p-carousel-prev-button,
+.p-carousel-next-button,
+.carousel-personalizado {
+  border: none !important;
+  border-width: 0px !important;
+  outline: none !important;
+  outline-width: 0px !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
 }
