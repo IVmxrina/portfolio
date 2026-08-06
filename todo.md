@@ -1,4 +1,5 @@
-- Hacer tabs de proyectos
 - Embellecer carousel proyectos
 - Hacer pagina de contacto
-- 
+- Hacer tabs
+- Añadir informacion de los proyectos
+- Escribir informacion portfolio
