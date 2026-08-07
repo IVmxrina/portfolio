@@ -28,14 +28,21 @@
       @for (proyecto of proyectos; track proyecto.value) {
         <p-tabpanel [value]="proyecto.value">
           <div class="preview-proyectos">
-            <div class="portada">
-              <div class="foto">
 
-              </div>
-              <div class="texto">
+            <div class="portada">
+              <div class="titulo-proyecto">
                 <h1>{{ proyecto.name }}</h1>
-                <p>Contenido de: {{ proyecto.name }}</p>
               </div>
+              <div class="margen-portada">
+                  <div class="foto">
+
+                  </div>
+                  <div class="texto">
+                    <p>Contenido de: {{ proyecto.name }}</p>
+                  </div>
+              </div>
+
+
 
             </div>
             <div class="demo"></div>
