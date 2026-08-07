@@ -1,22 +1,22 @@
 <div class="body-contenido">
   <div class="cuerpo">
-    <!-- Componente raíz de PrimeNG para controlar el estado de los tabs -->
+
     <p-tabs [value]="1">
 
       <div class="tabs">
         <p-tablist>
           <p-carousel
-            [value]="items"
+            [value]="proyectos"
             [numVisible]="4"
             [numScroll]="1"
             [circular]="true"
             class="carousel-personalizado"
           >
-            <ng-template pTemplate="item" let-item>
+            <ng-template pTemplate="proyecto" let-proyecto>
               <div class="aaa">
                 <div class="boton-tab">
-                  <p-tab [value]="item.value">
-                    <span>{{ item.name }}</span>
+                  <p-tab [value]="proyecto.value">
+                    <span>{{ proyecto.name }}</span>
                   </p-tab>
                 </div>
               </div>
@@ -25,16 +25,18 @@
         </p-tablist>
       </div>
 
-      <!-- Paneles de contenido: uno para cada pestaña basado en su value -->
-      @for (item of items; track item.value) {
-        <p-tabpanel [value]="item.value">
+      @for (proyecto of proyectos; track proyecto.value) {
+        <p-tabpanel [value]="proyecto.value">
           <div class="preview-proyectos">
             <div class="portada">
               <div class="foto">
-                <!-- Aquí puedes renderizar datos específicos si lo deseas -->
-                <p>Contenido de: {{ item.name }}</p>
+
               </div>
-              <div class="texto"></div>
+              <div class="texto">
+                <h1>{{ proyecto.name }}</h1>
+                <p>Contenido de: {{ proyecto.name }}</p>
+              </div>
+
             </div>
             <div class="demo"></div>
             <div class="links-proyecto"></div>
