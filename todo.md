@@ -3,3 +3,4 @@
 - Hacer tabs
 - Añadir informacion de los proyectos
 - Escribir informacion portfolio
+- Los tabs deben llamar a diferentes componentes (ie. componente de super, home lab...)
